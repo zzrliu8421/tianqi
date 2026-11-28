@@ -1,0 +1,756 @@
+{
+ "date": "2026-11-27",
+ "comparedAt": "2026-11-28T22:28:22.232Z",
+ "reference": "Open-Meteo Previous Runs API day-0(当日分析值,与 backfill.js 一致)",
+ "rainThresholdMM": 0.2,
+ "note": "errTmax/errTmin 为「预报 − 实况」(°C,正=报高);rainHit 为降水有无命中;某源当天缺失/出错即缺席",
+ "cities": [
+  {
+   "id": "beijing",
+   "city": "北京",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 9.8,
+    "tmin": 3.9,
+    "precip": 0
+   },
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 10.1,
+       "tmin": 4.4,
+       "precipProb": 0,
+       "precipMM": null
+      },
+      "errTmax": 0.3,
+      "errTmin": 0.5,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 9,
+       "tmin": 3.6,
+       "precipProb": 2,
+       "precipMM": null
+      },
+      "errTmax": -0.8,
+      "errTmin": -0.3,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    },
+    {
+     "source": "amap",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 10,
+       "tmin": -1,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 0.2,
+      "errTmin": -4.9,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 12,
+       "tmin": -2,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 2.2,
+      "errTmin": -5.9,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 10.66,
+       "tmin": 2.79,
+       "precipProb": 0,
+       "precipMM": 0
+      },
+      "errTmax": 0.86,
+      "errTmin": -1.11,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": null
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 10,
+       "tmin": -1,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 0.2,
+      "errTmin": -4.9,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 12,
+       "tmin": -2,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 2.2,
+      "errTmin": -5.9,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "shanghai",
+   "city": "上海",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 19.6,
+    "tmin": 8.2,
+    "precip": 0
+   },
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 19.1,
+       "tmin": 8.8,
+       "precipProb": 0,
+       "precipMM": null
+      },
+      "errTmax": -0.5,
+      "errTmin": 0.6,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 19.9,
+       "tmin": 7.9,
+       "precipProb": 0,
+       "precipMM": null
+      },
+      "errTmax": 0.3,
+      "errTmin": -0.3,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    },
+    {
+     "source": "amap",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 20,
+       "tmin": 10,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 0.4,
+      "errTmin": 1.8,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 21,
+       "tmin": 10,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 1.4,
+      "errTmin": 1.8,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 19.96,
+       "tmin": 9.54,
+       "precipProb": 0,
+       "precipMM": 0
+      },
+      "errTmax": 0.36,
+      "errTmin": 1.34,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": null
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 20,
+       "tmin": 10,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 0.4,
+      "errTmin": 1.8,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 21,
+       "tmin": 10,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 1.4,
+      "errTmin": 1.8,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "guangzhou",
+   "city": "广州",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 24.7,
+    "tmin": 15,
+    "precip": 0
+   },
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 24.3,
+       "tmin": 14.7,
+       "precipProb": 2,
+       "precipMM": null
+      },
+      "errTmax": -0.4,
+      "errTmin": -0.3,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 24.9,
+       "tmin": 15.8,
+       "precipProb": 22,
+       "precipMM": null
+      },
+      "errTmax": 0.2,
+      "errTmin": 0.8,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    },
+    {
+     "source": "amap",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 25,
+       "tmin": 13,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 0.3,
+      "errTmin": -2,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 23,
+       "tmin": 16,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": -1.7,
+      "errTmin": 1,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 25.07,
+       "tmin": 17.57,
+       "precipProb": 0,
+       "precipMM": 0
+      },
+      "errTmax": 0.37,
+      "errTmin": 2.57,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": null
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 25,
+       "tmin": 13,
+       "precipProb": null,
+       "precipMM": 1.7
+      },
+      "errTmax": 0.3,
+      "errTmin": -2,
+      "forecastRain": true,
+      "actualRain": false,
+      "rainHit": false
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 23,
+       "tmin": 16,
+       "precipProb": null,
+       "precipMM": 3.1
+      },
+      "errTmax": -1.7,
+      "errTmin": 1,
+      "forecastRain": true,
+      "actualRain": false,
+      "rainHit": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "chengdu",
+   "city": "成都",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 18.6,
+    "tmin": 6.9,
+    "precip": 0
+   },
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 18.9,
+       "tmin": 6.6,
+       "precipProb": 0,
+       "precipMM": null
+      },
+      "errTmax": 0.3,
+      "errTmin": -0.3,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 19.4,
+       "tmin": 7,
+       "precipProb": 0,
+       "precipMM": null
+      },
+      "errTmax": 0.8,
+      "errTmin": 0.1,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    },
+    {
+     "source": "amap",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 21,
+       "tmin": 7,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 2.4,
+      "errTmin": 0.1,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 20,
+       "tmin": 9,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 1.4,
+      "errTmin": 2.1,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 19.17,
+       "tmin": 10.49,
+       "precipProb": 0,
+       "precipMM": 0
+      },
+      "errTmax": 0.57,
+      "errTmin": 3.59,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": null
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 21,
+       "tmin": 7,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 2.4,
+      "errTmin": 0.1,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 20,
+       "tmin": 9,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 1.4,
+      "errTmin": 2.1,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "nanyang",
+   "city": "南阳",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 17.6,
+    "tmin": 7.7,
+    "precip": 0.1
+   },
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 17.6,
+       "tmin": 7.1,
+       "precipProb": 2,
+       "precipMM": null
+      },
+      "errTmax": 0,
+      "errTmin": -0.6,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 17.2,
+       "tmin": 5.9,
+       "precipProb": 2,
+       "precipMM": null
+      },
+      "errTmax": -0.4,
+      "errTmin": -1.8,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    },
+    {
+     "source": "amap",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 18,
+       "tmin": 4,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 0.4,
+      "errTmin": -3.7,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 17,
+       "tmin": 3,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": -0.6,
+      "errTmin": -4.7,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 18.94,
+       "tmin": 8.87,
+       "precipProb": 0,
+       "precipMM": 0
+      },
+      "errTmax": 1.34,
+      "errTmin": 1.17,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": null
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 18,
+       "tmin": 4,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 0.4,
+      "errTmin": -3.7,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 17,
+       "tmin": 3,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": -0.6,
+      "errTmin": -4.7,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "newyork",
+   "city": "纽约",
+   "timezone": "America/New_York",
+   "actual": {
+    "tmax": 13.9,
+    "tmin": 6.2,
+    "precip": 0.4
+   },
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 15.4,
+       "tmin": 7.1,
+       "precipProb": 55,
+       "precipMM": null
+      },
+      "errTmax": 1.5,
+      "errTmin": 0.9,
+      "forecastRain": true,
+      "actualRain": true,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 13.8,
+       "tmin": 7,
+       "precipProb": 94,
+       "precipMM": null
+      },
+      "errTmax": -0.1,
+      "errTmin": 0.8,
+      "forecastRain": true,
+      "actualRain": true,
+      "rainHit": true
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 12.78,
+       "tmin": 7.07,
+       "precipProb": 60,
+       "precipMM": 0.0624
+      },
+      "errTmax": -1.12,
+      "errTmin": 0.87,
+      "forecastRain": true,
+      "actualRain": true,
+      "rainHit": true
+     },
+     "d3": null
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "recordedOn": "2026-11-26",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 13,
+       "tmin": 7,
+       "precipProb": null,
+       "precipMM": 0.4
+      },
+      "errTmax": -0.9,
+      "errTmin": 0.8,
+      "forecastRain": true,
+      "actualRain": true,
+      "rainHit": true
+     },
+     "d3": {
+      "recordedOn": "2026-11-24",
+      "forecast": {
+       "date": "2026-11-27",
+       "tmax": 14,
+       "tmin": 7,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 0.1,
+      "errTmin": 0.8,
+      "forecastRain": false,
+      "actualRain": true,
+      "rainHit": false
+     }
+    }
+   ]
+  }
+ ]
+}

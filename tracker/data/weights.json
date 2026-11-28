@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-28T00:00:06.138Z",
+ "generatedAt": "2026-11-28T22:28:29.160Z",
  "source": "tracker/data/live-compare(各源预报 vs Open-Meteo day-0 分析值)",
- "windowDays": 88,
+ "windowDays": 89,
  "minCityDays": 30,
  "weightsRule": "逆 MAE 归一化,按提前期分列;badge = 同日各源最高温极差 p90",
  "providerMap": {
@@ -19,21 +19,21 @@
  "sources": {
   "openmeteo": {
    "d1": {
-    "mae": 0.85,
+    "mae": 0.84,
     "bias": -0.08,
-    "n": 505
+    "n": 511
    },
    "d3": {
-    "mae": 1.15,
+    "mae": 1.14,
     "bias": 0.04,
-    "n": 481
+    "n": 487
    }
   },
   "caiyun": {
    "d1": {
     "mae": 0.88,
     "bias": 0.11,
-    "n": 522
+    "n": 528
    },
    "d3": {
     "mae": 1.33,
@@ -55,39 +55,39 @@
   },
   "amap": {
    "d1": {
-    "mae": 1.25,
-    "bias": 0.06,
-    "n": 125
+    "mae": 1.23,
+    "bias": 0.08,
+    "n": 130
    },
    "d3": {
-    "mae": 1.35,
-    "bias": 0.15,
-    "n": 120
+    "mae": 1.36,
+    "bias": 0.17,
+    "n": 125
    }
   },
   "qweather": {
    "d1": {
-    "mae": 1.26,
-    "bias": 0,
-    "n": 198
+    "mae": 1.25,
+    "bias": 0.01,
+    "n": 204
    },
    "d3": {
     "mae": 1.36,
-    "bias": 0.08,
-    "n": 186
+    "bias": 0.09,
+    "n": 192
    }
   }
  },
  "weights": {
   "openmeteo": {
    "w": {
-    "d1": 0.23,
+    "d1": 0.24,
     "d3": 0.22
    }
   },
   "caiyun": {
    "w": {
-    "d1": 0.23,
+    "d1": 0.22,
     "d3": 0.19
    }
   },
@@ -112,7 +112,7 @@
  },
  "fusedMae": {
   "d1": 0.99,
-  "d3": 1.25
+  "d3": 1.24
  },
  "badge": {
   "d1": 2.35,
