@@ -1,0 +1,418 @@
+{
+ "date": "2026-12-02",
+ "fetchedAt": "2026-12-02T13:48:01.800Z",
+ "targetDays": {
+  "d1": "2026-12-03",
+  "d3": "2026-12-05"
+ },
+ "keys": {
+  "amap": true,
+  "caiyun": true,
+  "qweather": true
+ },
+ "note": "各源「当天」对 D+1/D+3 的预报原样存档;温度 °C,precipProb 降水概率(%),precipMM 降水量(mm),无则为 null",
+ "cities": [
+  {
+   "id": "beijing",
+   "city": "北京",
+   "lat": 39.9,
+   "lon": 116.4,
+   "tz": "Asia/Shanghai",
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 6.3,
+      "tmin": 0.5,
+      "precipProb": 0,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 4.2,
+      "tmin": 2.8,
+      "precipProb": 69,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "amap",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 8,
+      "tmin": -2,
+      "precipProb": null,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 5,
+      "tmin": -1,
+      "precipProb": null,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 8.8,
+      "tmin": 1.36,
+      "precipProb": 0,
+      "precipMM": 0
+     },
+     "d3": null,
+     "note": "该源未覆盖 D+3"
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 8,
+      "tmin": -2,
+      "precipProb": null,
+      "precipMM": 0
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 5,
+      "tmin": -1,
+      "precipProb": null,
+      "precipMM": 1.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "shanghai",
+   "city": "上海",
+   "lat": 31.23,
+   "lon": 121.47,
+   "tz": "Asia/Shanghai",
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 20.3,
+      "tmin": 13,
+      "precipProb": 11,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 25.6,
+      "tmin": 17,
+      "precipProb": 14,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "amap",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 21,
+      "tmin": 13,
+      "precipProb": null,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 25,
+      "tmin": 19,
+      "precipProb": null,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 21.52,
+      "tmin": 13.15,
+      "precipProb": 0,
+      "precipMM": 0
+     },
+     "d3": null,
+     "note": "该源未覆盖 D+3"
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 21,
+      "tmin": 13,
+      "precipProb": null,
+      "precipMM": 0
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 25,
+      "tmin": 19,
+      "precipProb": null,
+      "precipMM": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "guangzhou",
+   "city": "广州",
+   "lat": 23.13,
+   "lon": 113.26,
+   "tz": "Asia/Shanghai",
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 28.8,
+      "tmin": 19.5,
+      "precipProb": 0,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 28.2,
+      "tmin": 22.3,
+      "precipProb": 90,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "amap",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 29,
+      "tmin": 19,
+      "precipProb": null,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 27,
+      "tmin": 22,
+      "precipProb": null,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 28.56,
+      "tmin": 20.27,
+      "precipProb": 0,
+      "precipMM": 0
+     },
+     "d3": null,
+     "note": "该源未覆盖 D+3"
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 29,
+      "tmin": 19,
+      "precipProb": null,
+      "precipMM": 0
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 27,
+      "tmin": 22,
+      "precipProb": null,
+      "precipMM": 1.1
+     }
+    }
+   ]
+  },
+  {
+   "id": "chengdu",
+   "city": "成都",
+   "lat": 30.57,
+   "lon": 104.07,
+   "tz": "Asia/Shanghai",
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 18.9,
+      "tmin": 10.1,
+      "precipProb": 0,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 19.9,
+      "tmin": 9.1,
+      "precipProb": 0,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "amap",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 19,
+      "tmin": 9,
+      "precipProb": null,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 20,
+      "tmin": 7,
+      "precipProb": null,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 19.96,
+      "tmin": 11.53,
+      "precipProb": 0,
+      "precipMM": 0
+     },
+     "d3": null,
+     "note": "该源未覆盖 D+3"
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 19,
+      "tmin": 9,
+      "precipProb": null,
+      "precipMM": 0
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 20,
+      "tmin": 7,
+      "precipProb": null,
+      "precipMM": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "nanyang",
+   "city": "南阳",
+   "lat": 32.99,
+   "lon": 112.53,
+   "tz": "Asia/Shanghai",
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 13.6,
+      "tmin": 6.9,
+      "precipProb": 0,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 14.3,
+      "tmin": 7.8,
+      "precipProb": 100,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "amap",
+     "error": "fetch failed"
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 16.03,
+      "tmin": 8.8,
+      "precipProb": 0,
+      "precipMM": 0
+     },
+     "d3": null,
+     "note": "该源未覆盖 D+3"
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 14,
+      "tmin": 5,
+      "precipProb": null,
+      "precipMM": 0
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 15,
+      "tmin": 5,
+      "precipProb": null,
+      "precipMM": 16.8
+     }
+    }
+   ]
+  },
+  {
+   "id": "newyork",
+   "city": "纽约",
+   "lat": 40.71,
+   "lon": -74.01,
+   "tz": "America/New_York",
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 11.3,
+      "tmin": 1.7,
+      "precipProb": 1,
+      "precipMM": null
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 15.4,
+      "tmin": 11.1,
+      "precipProb": 83,
+      "precipMM": null
+     }
+    },
+    {
+     "source": "caiyun",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 12.48,
+      "tmin": 3.07,
+      "precipProb": 0,
+      "precipMM": 0
+     },
+     "d3": null,
+     "note": "该源未覆盖 D+3"
+    },
+    {
+     "source": "qweather",
+     "d1": {
+      "date": "2026-12-03",
+      "tmax": 13,
+      "tmin": 8,
+      "precipProb": null,
+      "precipMM": 0
+     },
+     "d3": {
+      "date": "2026-12-05",
+      "tmax": 18,
+      "tmin": 6,
+      "precipProb": null,
+      "precipMM": 0.2
+     }
+    }
+   ]
+  }
+ ]
+}
