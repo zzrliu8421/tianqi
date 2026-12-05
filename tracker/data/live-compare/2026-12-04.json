@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-04",
+ "comparedAt": "2026-12-05T22:41:14.694Z",
+ "reference": "Open-Meteo Previous Runs API day-0(当日分析值,与 backfill.js 一致)",
+ "rainThresholdMM": 0.2,
+ "note": "errTmax/errTmin 为「预报 − 实况」(°C,正=报高);rainHit 为降水有无命中;某源当天缺失/出错即缺席",
+ "cities": [
+  {
+   "id": "beijing",
+   "city": "北京",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 7.6,
+    "tmin": -1.6,
+    "precip": 0
+   },
+   "sources": [
+    {
+     "source": "amap",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 8,
+       "tmin": 0,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 0.4,
+      "errTmin": 1.6,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "qweather",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 8,
+       "tmin": 0,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 0.4,
+      "errTmin": 1.6,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "shanghai",
+   "city": "上海",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 21,
+    "tmin": 13.4,
+    "precip": 0
+   },
+   "sources": [
+    {
+     "source": "amap",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 21,
+       "tmin": 17,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 0,
+      "errTmin": 3.6,
+      "forecastRain": null,
+      "actualRain": false,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "qweather",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 21,
+       "tmin": 17,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 0,
+      "errTmin": 3.6,
+      "forecastRain": false,
+      "actualRain": false,
+      "rainHit": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "guangzhou",
+   "city": "广州",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 28,
+    "tmin": 21.7,
+    "precip": 0.5
+   },
+   "sources": [
+    {
+     "source": "amap",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 29,
+       "tmin": 21,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 1,
+      "errTmin": -0.7,
+      "forecastRain": null,
+      "actualRain": true,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "qweather",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 29,
+       "tmin": 21,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 1,
+      "errTmin": -0.7,
+      "forecastRain": false,
+      "actualRain": true,
+      "rainHit": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "chengdu",
+   "city": "成都",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 17.5,
+    "tmin": 12.8,
+    "precip": 0.2
+   },
+   "sources": [
+    {
+     "source": "amap",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 18,
+       "tmin": 12,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": 0.5,
+      "errTmin": -0.8,
+      "forecastRain": null,
+      "actualRain": true,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "qweather",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 18,
+       "tmin": 12,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": 0.5,
+      "errTmin": -0.8,
+      "forecastRain": false,
+      "actualRain": true,
+      "rainHit": false
+     }
+    }
+   ]
+  },
+  {
+   "id": "nanyang",
+   "city": "南阳",
+   "timezone": "Asia/Shanghai",
+   "actual": {
+    "tmax": 13.1,
+    "tmin": 6.8,
+    "precip": 0.8
+   },
+   "sources": [
+    {
+     "source": "amap",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 13,
+       "tmin": 9,
+       "precipProb": null,
+       "precipMM": null
+      },
+      "errTmax": -0.1,
+      "errTmin": 2.2,
+      "forecastRain": null,
+      "actualRain": true,
+      "rainHit": null
+     }
+    },
+    {
+     "source": "qweather",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 13,
+       "tmin": 9,
+       "precipProb": null,
+       "precipMM": 0.6
+      },
+      "errTmax": -0.1,
+      "errTmin": 2.2,
+      "forecastRain": true,
+      "actualRain": true,
+      "rainHit": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "newyork",
+   "city": "纽约",
+   "timezone": "America/New_York",
+   "actual": {
+    "tmax": 15.6,
+    "tmin": 6.7,
+    "precip": 0.4
+   },
+   "sources": [
+    {
+     "source": "openmeteo",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 12.7,
+       "tmin": 9.5,
+       "precipProb": 89,
+       "precipMM": null
+      },
+      "errTmax": -2.9,
+      "errTmin": 2.8,
+      "forecastRain": true,
+      "actualRain": true,
+      "rainHit": true
+     }
+    },
+    {
+     "source": "qweather",
+     "d1": null,
+     "d3": {
+      "recordedOn": "2026-12-01",
+      "forecast": {
+       "date": "2026-12-04",
+       "tmax": 13,
+       "tmin": 10,
+       "precipProb": null,
+       "precipMM": 0
+      },
+      "errTmax": -2.6,
+      "errTmin": 3.3,
+      "forecastRain": false,
+      "actualRain": true,
+      "rainHit": false
+     }
+    }
+   ]
+  }
+ ]
+}
