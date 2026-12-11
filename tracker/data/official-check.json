@@ -1,46 +1,46 @@
 {
- "updatedAt": "2026-12-10T06:13:55.689Z",
- "latestDate": "2026-12-10",
+ "updatedAt": "2026-12-11T08:01:41.516Z",
+ "latestDate": "2026-12-11",
  "rows": [
   {
    "city": "北京",
-   "self": 64,
+   "self": 78,
    "selfPrimary": "PM25",
-   "caiyun": 72,
+   "caiyun": 94,
    "qweather": null,
-   "note": "自算vs彩云差8 "
+   "note": "自算vs彩云差16 "
   },
   {
    "city": "上海",
-   "self": 50,
-   "selfPrimary": null,
-   "caiyun": 50,
+   "self": 54,
+   "selfPrimary": "PM25",
+   "caiyun": 56,
    "qweather": null,
    "note": ""
   },
   {
    "city": "广州",
-   "self": 32,
+   "self": 28,
    "selfPrimary": null,
-   "caiyun": 32,
+   "caiyun": 20,
    "qweather": null,
-   "note": ""
+   "note": "自算vs彩云差8 "
   },
   {
    "city": "成都",
-   "self": 37,
-   "selfPrimary": null,
-   "caiyun": 38,
+   "self": 58,
+   "selfPrimary": "PM25",
+   "caiyun": 62,
    "qweather": null,
    "note": ""
   },
   {
    "city": "南阳",
-   "self": 43,
-   "selfPrimary": null,
-   "caiyun": 43,
+   "self": 70,
+   "selfPrimary": "PM25",
+   "caiyun": 82,
    "qweather": null,
-   "note": ""
+   "note": "自算vs彩云差12 "
   },
   {
    "city": "纽约",
@@ -53,32 +53,32 @@
  ],
  "stats": {
   "北京": {
-   "nDays": 45,
-   "meanAbsDiff": 11.96,
-   "lastDiff": 8
+   "nDays": 46,
+   "meanAbsDiff": 12.04,
+   "lastDiff": 16
   },
   "上海": {
-   "nDays": 45,
-   "meanAbsDiff": 13.76,
-   "lastDiff": 0
+   "nDays": 46,
+   "meanAbsDiff": 13.5,
+   "lastDiff": 2
   },
   "广州": {
-   "nDays": 45,
-   "meanAbsDiff": 11.6,
-   "lastDiff": 0
+   "nDays": 46,
+   "meanAbsDiff": 11.52,
+   "lastDiff": 8
   },
   "成都": {
-   "nDays": 45,
-   "meanAbsDiff": 9.91,
-   "lastDiff": 1
+   "nDays": 46,
+   "meanAbsDiff": 9.78,
+   "lastDiff": 4
   },
   "南阳": {
-   "nDays": 45,
-   "meanAbsDiff": 5.98,
-   "lastDiff": 0
+   "nDays": 46,
+   "meanAbsDiff": 6.11,
+   "lastDiff": 12
   },
   "纽约": {
-   "nDays": 45,
+   "nDays": 46,
    "meanAbsDiff": 0,
    "lastDiff": 0
   }
@@ -354,6 +354,12 @@
     "self": 64,
     "caiyun": 72,
     "qweather": null
+   },
+   {
+    "date": "2026-12-11",
+    "self": 78,
+    "caiyun": 94,
+    "qweather": null
    }
   ],
   "上海": [
@@ -625,6 +631,12 @@
     "date": "2026-12-10",
     "self": 50,
     "caiyun": 50,
+    "qweather": null
+   },
+   {
+    "date": "2026-12-11",
+    "self": 54,
+    "caiyun": 56,
     "qweather": null
    }
   ],
@@ -898,6 +910,12 @@
     "self": 32,
     "caiyun": 32,
     "qweather": null
+   },
+   {
+    "date": "2026-12-11",
+    "self": 28,
+    "caiyun": 20,
+    "qweather": null
    }
   ],
   "成都": [
@@ -1169,6 +1187,12 @@
     "date": "2026-12-10",
     "self": 37,
     "caiyun": 38,
+    "qweather": null
+   },
+   {
+    "date": "2026-12-11",
+    "self": 58,
+    "caiyun": 62,
     "qweather": null
    }
   ],
@@ -1442,6 +1466,12 @@
     "self": 43,
     "caiyun": 43,
     "qweather": null
+   },
+   {
+    "date": "2026-12-11",
+    "self": 70,
+    "caiyun": 82,
+    "qweather": null
    }
   ],
   "纽约": [
@@ -1711,6 +1741,12 @@
    },
    {
     "date": "2026-12-10",
+    "self": 0,
+    "caiyun": 0,
+    "qweather": null
+   },
+   {
+    "date": "2026-12-11",
     "self": 0,
     "caiyun": 0,
     "qweather": null
