@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "comparedAt": "2026-12-16T07:40:44.407Z",
+ "comparedAt": "2026-12-16T23:00:30.895Z",
  "reference": "Open-Meteo Previous Runs API day-0(当日分析值,与 backfill.js 一致)",
  "rainThresholdMM": 0.2,
  "note": "errTmax/errTmin 为「预报 − 实况」(°C,正=报高);rainHit 为降水有无命中;某源当天缺失/出错即缺席",
@@ -10,8 +10,8 @@
    "city": "北京",
    "timezone": "Asia/Shanghai",
    "actual": {
-    "tmax": 0.4,
-    "tmin": -6.7,
+    "tmax": 0.3,
+    "tmin": -6.8,
     "precip": 0
    },
    "sources": [
@@ -26,8 +26,8 @@
        "precipProb": 0,
        "precipMM": null
       },
-      "errTmax": 0.2,
-      "errTmin": -0.8,
+      "errTmax": 0.3,
+      "errTmin": -0.7,
       "forecastRain": false,
       "actualRain": false,
       "rainHit": true
@@ -41,8 +41,8 @@
        "precipProb": 0,
        "precipMM": null
       },
-      "errTmax": -0.3,
-      "errTmin": -2.3,
+      "errTmax": -0.2,
+      "errTmin": -2.2,
       "forecastRain": false,
       "actualRain": false,
       "rainHit": true
@@ -59,8 +59,8 @@
        "precipProb": null,
        "precipMM": null
       },
-      "errTmax": -0.4,
-      "errTmin": -3.3,
+      "errTmax": -0.3,
+      "errTmin": -3.2,
       "forecastRain": null,
       "actualRain": false,
       "rainHit": null
@@ -74,8 +74,8 @@
        "precipProb": null,
        "precipMM": null
       },
-      "errTmax": -0.4,
-      "errTmin": -3.3,
+      "errTmax": -0.3,
+      "errTmin": -3.2,
       "forecastRain": null,
       "actualRain": false,
       "rainHit": null
@@ -92,8 +92,8 @@
        "precipProb": 0,
        "precipMM": 0
       },
-      "errTmax": 0.9,
-      "errTmin": 0.15,
+      "errTmax": 1,
+      "errTmin": 0.25,
       "forecastRain": false,
       "actualRain": false,
       "rainHit": true
@@ -111,8 +111,8 @@
        "precipProb": null,
        "precipMM": 0
       },
-      "errTmax": -0.4,
-      "errTmin": -3.3,
+      "errTmax": -0.3,
+      "errTmin": -3.2,
       "forecastRain": false,
       "actualRain": false,
       "rainHit": true
@@ -126,8 +126,8 @@
        "precipProb": null,
        "precipMM": 0
       },
-      "errTmax": -0.4,
-      "errTmin": -3.3,
+      "errTmax": -0.3,
+      "errTmin": -3.2,
       "forecastRain": false,
       "actualRain": false,
       "rainHit": true
@@ -270,8 +270,8 @@
    "city": "广州",
    "timezone": "Asia/Shanghai",
    "actual": {
-    "tmax": 23.6,
-    "tmin": 17.6,
+    "tmax": 23.5,
+    "tmin": 17.5,
     "precip": 23.6
    },
    "sources": [
@@ -286,8 +286,8 @@
        "precipProb": 93,
        "precipMM": null
       },
-      "errTmax": 0.3,
-      "errTmin": 0.1,
+      "errTmax": 0.4,
+      "errTmin": 0.2,
       "forecastRain": true,
       "actualRain": true,
       "rainHit": true
@@ -301,8 +301,8 @@
        "precipProb": 62,
        "precipMM": null
       },
-      "errTmax": 1,
-      "errTmin": 0.3,
+      "errTmax": 1.1,
+      "errTmin": 0.4,
       "forecastRain": true,
       "actualRain": true,
       "rainHit": true
@@ -319,8 +319,8 @@
        "precipProb": null,
        "precipMM": null
       },
-      "errTmax": -3.6,
-      "errTmin": -3.6,
+      "errTmax": -3.5,
+      "errTmin": -3.5,
       "forecastRain": null,
       "actualRain": true,
       "rainHit": null
@@ -334,8 +334,8 @@
        "precipProb": null,
        "precipMM": null
       },
-      "errTmax": 0.4,
-      "errTmin": -2.6,
+      "errTmax": 0.5,
+      "errTmin": -2.5,
       "forecastRain": null,
       "actualRain": true,
       "rainHit": null
@@ -352,8 +352,8 @@
        "precipProb": 60,
        "precipMM": 0.0622
       },
-      "errTmax": -1.79,
-      "errTmin": 1.04,
+      "errTmax": -1.69,
+      "errTmin": 1.14,
       "forecastRain": true,
       "actualRain": true,
       "rainHit": true
@@ -371,8 +371,8 @@
        "precipProb": null,
        "precipMM": 3.6
       },
-      "errTmax": -3.6,
-      "errTmin": -3.6,
+      "errTmax": -3.5,
+      "errTmin": -3.5,
       "forecastRain": true,
       "actualRain": true,
       "rainHit": true
@@ -386,8 +386,8 @@
        "precipProb": null,
        "precipMM": 2.3
       },
-      "errTmax": 0.4,
-      "errTmin": -2.6,
+      "errTmax": 0.5,
+      "errTmin": -2.5,
       "forecastRain": true,
       "actualRain": true,
       "rainHit": true
