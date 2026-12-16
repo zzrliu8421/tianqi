@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "comparedAt": "2026-12-15T12:35:11.842Z",
+ "comparedAt": "2026-12-16T07:40:40.280Z",
  "reference": "Open-Meteo Previous Runs API day-0(当日分析值,与 backfill.js 一致)",
  "rainThresholdMM": 0.2,
  "note": "errTmax/errTmin 为「预报 − 实况」(°C,正=报高);rainHit 为降水有无命中;某源当天缺失/出错即缺席",
