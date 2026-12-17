@@ -1,46 +1,46 @@
 {
- "updatedAt": "2026-12-16T23:00:49.940Z",
- "latestDate": "2026-12-17",
+ "updatedAt": "2026-12-17T20:30:02.833Z",
+ "latestDate": "2026-12-18",
  "rows": [
   {
    "city": "北京",
-   "self": 75,
-   "selfPrimary": "NO2",
-   "caiyun": 45,
-   "qweather": null,
-   "note": "自算vs彩云差30 "
-  },
-  {
-   "city": "上海",
-   "self": 68,
-   "selfPrimary": "PM25",
-   "caiyun": 78,
+   "self": 28,
+   "selfPrimary": null,
+   "caiyun": 18,
    "qweather": null,
    "note": "自算vs彩云差10 "
   },
   {
-   "city": "广州",
-   "self": 29,
-   "selfPrimary": null,
-   "caiyun": 12,
+   "city": "上海",
+   "self": 71,
+   "selfPrimary": "PM25",
+   "caiyun": 84,
    "qweather": null,
-   "note": "自算vs彩云差17 "
+   "note": "自算vs彩云差13 "
   },
   {
-   "city": "成都",
-   "self": 44,
+   "city": "广州",
+   "self": 35,
    "selfPrimary": null,
    "caiyun": 32,
    "qweather": null,
-   "note": "自算vs彩云差12 "
+   "note": ""
+  },
+  {
+   "city": "成都",
+   "self": 39,
+   "selfPrimary": null,
+   "caiyun": 39,
+   "qweather": null,
+   "note": ""
   },
   {
    "city": "南阳",
-   "self": 60,
-   "selfPrimary": "PM10",
-   "caiyun": 65,
+   "self": 74,
+   "selfPrimary": "PM25",
+   "caiyun": 88,
    "qweather": null,
-   "note": ""
+   "note": "自算vs彩云差14 "
   },
   {
    "city": "纽约",
@@ -53,32 +53,32 @@
  ],
  "stats": {
   "北京": {
-   "nDays": 52,
-   "meanAbsDiff": 12.46,
-   "lastDiff": 30
-  },
-  "上海": {
-   "nDays": 52,
-   "meanAbsDiff": 13.17,
+   "nDays": 53,
+   "meanAbsDiff": 12.42,
    "lastDiff": 10
   },
+  "上海": {
+   "nDays": 53,
+   "meanAbsDiff": 13.17,
+   "lastDiff": 13
+  },
   "广州": {
-   "nDays": 52,
-   "meanAbsDiff": 11.44,
-   "lastDiff": 17
+   "nDays": 53,
+   "meanAbsDiff": 11.28,
+   "lastDiff": 3
   },
   "成都": {
-   "nDays": 52,
-   "meanAbsDiff": 9.42,
-   "lastDiff": 12
+   "nDays": 53,
+   "meanAbsDiff": 9.25,
+   "lastDiff": 0
   },
   "南阳": {
-   "nDays": 52,
-   "meanAbsDiff": 5.85,
-   "lastDiff": 5
+   "nDays": 53,
+   "meanAbsDiff": 6,
+   "lastDiff": 14
   },
   "纽约": {
-   "nDays": 52,
+   "nDays": 53,
    "meanAbsDiff": 0,
    "lastDiff": 0
   }
@@ -396,6 +396,12 @@
     "self": 75,
     "caiyun": 45,
     "qweather": null
+   },
+   {
+    "date": "2026-12-18",
+    "self": 28,
+    "caiyun": 18,
+    "qweather": null
    }
   ],
   "上海": [
@@ -709,6 +715,12 @@
     "date": "2026-12-17",
     "self": 68,
     "caiyun": 78,
+    "qweather": null
+   },
+   {
+    "date": "2026-12-18",
+    "self": 71,
+    "caiyun": 84,
     "qweather": null
    }
   ],
@@ -1024,6 +1036,12 @@
     "self": 29,
     "caiyun": 12,
     "qweather": null
+   },
+   {
+    "date": "2026-12-18",
+    "self": 35,
+    "caiyun": 32,
+    "qweather": null
    }
   ],
   "成都": [
@@ -1337,6 +1355,12 @@
     "date": "2026-12-17",
     "self": 44,
     "caiyun": 32,
+    "qweather": null
+   },
+   {
+    "date": "2026-12-18",
+    "self": 39,
+    "caiyun": 39,
     "qweather": null
    }
   ],
@@ -1652,6 +1676,12 @@
     "self": 60,
     "caiyun": 65,
     "qweather": null
+   },
+   {
+    "date": "2026-12-18",
+    "self": 74,
+    "caiyun": 88,
+    "qweather": null
    }
   ],
   "纽约": [
@@ -1963,6 +1993,12 @@
    },
    {
     "date": "2026-12-17",
+    "self": 0,
+    "caiyun": 0,
+    "qweather": null
+   },
+   {
+    "date": "2026-12-18",
     "self": 0,
     "caiyun": 0,
     "qweather": null
